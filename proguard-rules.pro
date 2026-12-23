@@ -1,0 +1,3 @@
+-keep class com.madblocker.database.** { *; }
+-keep class com.madblocker.data.model.** { *; }
+-keepattributes Signature, InnerClasses, EnclosingMethod

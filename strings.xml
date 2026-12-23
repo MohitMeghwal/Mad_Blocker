@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAD BLOCKER</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_blocklist">Blocklist</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="status_protected">PROTECTED</string>
+    <string name="status_connecting">CONNECTING</string>
+    <string name="status_disconnected">DISCONNECTED</string>
+    <string name="status_error">ERROR</string>
+
+    <string name="btn_start">START</string>
+    <string name="btn_stop">STOP</string>
+
+    <string name="stat_blocked">Blocked</string>
+    <string name="stat_allowed">Allowed</string>
+    <string name="stat_selected_apps">Selected Apps</string>
+
+    <string name="hint_select_apps_first">Select at least one app in the Apps tab to start protection.</string>
+    <string name="error_vpn_denied">VPN permission was denied. Protection could not start.</string>
+    <string name="error_vpn_failed">Could not start the filtering VPN service.</string>
+    <string name="error_no_internet">No active internet connection detected.</string>
+    <string name="error_invalid_domain">Enter a valid domain name such as ads.example.com</string>
+
+    <string name="apps_title">Select Apps</string>
+    <string name="apps_subtitle">Only selected apps route DNS requests through MAD BLOCKER.</string>
+    <string name="apps_search_hint">Search installed apps…</string>
+    <string name="apps_select_all">Select All</string>
+    <string name="apps_deselect_all">Deselect All</string>
+    <string name="apps_save">Save Selection</string>
+    <string name="apps_saved_msg">App selection saved.</string>
+    <string name="apps_reconnecting_msg">Selection saved. Reconnecting protection…</string>
+    <string name="apps_selected_count">%1$d selected</string>
+
+    <string name="blocklist_title">Blocklist</string>
+    <string name="blocklist_subtitle">Control custom domains and YouTube helper features.</string>
+    <string name="blocklist_add">Add Rule</string>
+    <string name="blocklist_search_hint">Search domains…</string>
+    <string name="blocklist_filter_all">All</string>
+    <string name="blocklist_filter_blocked">Blocked</string>
+    <string name="blocklist_filter_allowed">Allowed</string>
+    <string name="blocklist_restore">Restore Defaults</string>
+    <string name="blocklist_rule_added">Rule saved for %1$s</string>
+    <string name="blocklist_rule_removed">Rule removed</string>
+    <string name="blocklist_defaults_restored">Default blocklist rules restored.</string>
+    <string name="blocklist_type_block">Block</string>
+    <string name="blocklist_type_allow">Allow</string>
+
+    <string name="youtube_section_title">YouTube Features</string>
+    <string name="youtube_dns_note">YouTube serves ads and videos from shared domains. DNS filtering reduces known trackers but cannot reliably remove all in-stream YouTube ads.</string>
+    <string name="sponsorblock_title">SponsorBlock Community API</string>
+    <string name="sponsorblock_note">Fetches public community skip timestamps for a video ID. Automatic skipping inside the official YouTube app is not supported without a compatible playback environment.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_auto_reconnect">Auto-reconnect VPN</string>
+    <string name="settings_auto_reconnect_desc">Restart protection automatically after device reboot.</string>
+    <string name="settings_clear_history">Clear Activity History</string>
+    <string name="settings_clear_history_desc">Reset local blocked and allowed request counters and logs.</string>
+    <string name="settings_restore_defaults">Restore Default Settings</string>
+    <string name="settings_about">About MAD BLOCKER</string>
+    <string name="settings_about_desc">Free, open-source local DNS filtering for Android. No login, no ads, no subscriptions.</string>
+    <string name="settings_privacy">Privacy Information</string>
+    <string name="settings_privacy_desc">MAD BLOCKER processes DNS domain names locally on your device. It does not decrypt HTTPS traffic, inspect passwords, collect browsing history, or send data to any MAD BLOCKER server. Allowed queries are forwarded directly to your chosen public DNS resolver (Cloudflare 1.1.1.1 / Quad9 9.9.9.9).</string>
+
+    <string name="notif_channel_name">MAD BLOCKER Protection</string>
+    <string name="notif_channel_desc">Shows when local DNS filtering is active.</string>
+    <string name="notif_title">Protection Active</string>
+    <string name="notif_text">Filtering DNS for %1$d app(s) • %2$d blocked</string>
+    <string name="notif_action_stop">Stop</string>
+</resources>

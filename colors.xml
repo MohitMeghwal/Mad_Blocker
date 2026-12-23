@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mb_bg_dark">#0C1012</color>
+    <color name="mb_surface_dark">#151B1F</color>
+    <color name="mb_teal">#1FE3B2</color>
+    <color name="mb_teal_dark">#0FB89B</color>
+    <color name="mb_white">#F2F6F7</color>
+</resources>
